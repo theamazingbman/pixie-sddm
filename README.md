@@ -30,6 +30,8 @@ Pixie SDDM automatically detects your system and installs the correct version.
 ```bash
 git clone https://github.com/theamazingbman/pixie-sddm.git
 cd pixie-sddm
+chmod +x install.sh
+sed -i 's/\r$//' install.sh
 sudo ./install.sh
 ```
 
